@@ -71,3 +71,26 @@ CREATE TABLE parametre_salaire (
     pct_bas  DECIMAL(5,2) NOT NULL DEFAULT 8,   -- si versement < minimum
     date_application DATE NOT NULL
 );
+
+CREATE TABLE salaire_livreur (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    livreur_id INT NOT NULL,
+    moto_id INT NOT NULL,
+
+    date_salaire DATE NOT NULL,
+
+    versement DECIMAL(12,2) NOT NULL,
+    minimum_applique DECIMAL(12,2) NOT NULL,
+
+    pourcentage_applique DECIMAL(5,2) NOT NULL,
+
+    montant_salaire DECIMAL(12,2) NOT NULL,
+
+    date_calcul DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    FOREIGN KEY (livreur_id) REFERENCES livreur(id),
+    FOREIGN KEY (moto_id) REFERENCES moto(id),
+
+    UNIQUE (livreur_id, moto_id, date_salaire)
+);

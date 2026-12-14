@@ -74,9 +74,9 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Script `insert_data.sql` créé |Sitraka| Fait | |
 | [x] | Au moins 4 motos et 4 livreurs |Sitraka| Fait | |
 | [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |Siraka| Fait | |
-| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |Sitraka| Fait |	Janvier et février 2026 et 2 tournées par jour|
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |Sitraka| Fait | Livreur 1 : motos 1 et 2, les 5 et 7 janvier	|
-| [x] | Pannes insérées, dont une qui chevauche deux mois |Sitraka| Fait | 	3 pannes,	Du 30 janvier au 4 février|
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |Sitraka| Fait ||
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |Sitraka| Fait ||
+| [x] | Pannes insérées, dont une qui chevauche deux mois |Sitraka| Fait | |
 
 ## 3. Saisie des tournées
 
@@ -92,7 +92,7 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | 1. Liste par jour des motos et du livreur correspondant | Sitraka | Fait |16 tournées affichées|
+| [x] | 1. Liste par jour des motos et du livreur correspondant | Sitraka | Fait | |
 | [x] | 1.a Colonne « kilomètres effectués » | Sitraka | Fait | |
 | [x] | 1.b Colonne « montant recette » | Sitraka | Fait | |
 | [x] | 1.c Colonne « montant carburant » | Sitraka | Fait | |
@@ -116,11 +116,11 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
+| [x] | Saisie du versement minimum par moto | Sitraka | Fait | |
+| [] | Versement du jour = total des recettes de la moto pour la journée |  | À faire | |
+| [x] | Règle : 25 % du versement si versement ≥ minimum | Sitraka | Fait | |
 | [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
+| [x] | Pourcentages (25 % et 8 %) modifiables depuis l'application | Sitraka | Fait | |
 | [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
 | [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
 
