@@ -22,6 +22,7 @@
             <input type="number" step="0.01" min="0" name="carburant" required>
         </label>
     </p>
+
     <button type="submit">Enregistrer</button>
 </form>
 <?php $content = ob_get_clean(); include __DIR__ . '/layout.php'; ?>
