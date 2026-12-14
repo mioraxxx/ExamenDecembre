@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé |Sitraka| Fait | |
+| [x] | Au moins 4 motos et 4 livreurs |Sitraka| Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |Siraka| Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |Sitraka| Fait |	Janvier et février 2026 et 2 tournées par jour|
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |Sitraka| Fait | Livreur 1 : motos 1 et 2, les 5 et 7 janvier	|
+| [x] | Pannes insérées, dont une qui chevauche deux mois |Sitraka| Fait | 	3 pannes,	Du 30 janvier au 4 février|
 
 ## 3. Saisie des tournées
 
