@@ -10,8 +10,5 @@ th{background:#222E76;color:#fff}a{color:#222E76}dt{font-weight:bold;margin-top:
 </style>
 </head>
 <body>
-<?php if (!empty($_SESSION['user'])): ?>
-<p style="text-align:right">Connecté : <?= htmlspecialchars($_SESSION['user']) ?> — <a href="/logout">Déconnexion</a></p>
-<?php endif; ?>
 <?= $content ?></body>
 </html>

@@ -82,11 +82,11 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | Miora | Fait | Un peu difficile avec la structure des fichiers |
+| [x] | Formulaire de saisie : date et heure de fin | Miora | Fait | Un peu difficile avec la structure des fichiers |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Miora | Fait | Un peu difficile avec la structure des fichiers |
+| [x] | Formulaire de saisie : montant du carburant | Miora | Fait | Un peu difficile avec la structure des fichiers |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Miora | Fait | Un peu difficile avec la structure des fichiers |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
