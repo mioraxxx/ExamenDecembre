@@ -1,0 +1,2 @@
+CREATE DATABASE moto;
+USE moto;
