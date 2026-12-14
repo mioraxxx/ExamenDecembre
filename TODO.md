@@ -57,13 +57,13 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Miora | Fait | |
-| [x] | Modèle conceptuel de données (MCD) dessiné |Sitraka | Fait | |
-| [x] | Modèle logique de données (MLD) rédigé | | Fait | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | Fait | |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | Fait | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | Fait | |
-| [x] | Table des pannes de moto (date de début, date de fin) | | Fait | |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | Fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné |Miora | Fait | |
+| [x] | Modèle logique de données (MLD) rédigé | Miora| Fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Miora | Fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Miora| Fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Miora | Fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) |Miora | Fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Miora | Fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
